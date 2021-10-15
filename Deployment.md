@@ -9,9 +9,7 @@
   - sparqlist-production: https://integbio.jp/togosite/sparqlist/
   - sparqlist-dev: https://integbio.jp/togosite_dev/sparqlist/
 - DX-server
-  - dx-server-ep:
-    - app/main: https://togodx.dbcls.jp/human/
-    - app/develop: http://togodx-dx-server-dev.s3-website-ap-northeast-1.amazonaws.com
+  - dx-server-ep: https://togodx.dbcls.jp/human/breakdown
   - dx-server-aws: TBA
 
 ## Deployment
