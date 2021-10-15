@@ -23,6 +23,6 @@
 
 ## ToDo
 
-- [ ] app の現行の develop を main にマージしてリリースを作る (PR+action)
+- [x] app の現行の develop を main にマージしてリリースを作る (PR+action)
 - [ ] dx-server が app の main を参照するように actions を修正する
 - [ ] dx-server-dev bucket を作って app の dev を参照してデプロイする actions を作る
