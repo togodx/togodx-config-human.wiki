@@ -18,7 +18,7 @@
 |:--:|:--:|:--:|
 |sparqlist-production|[production](http://togodx-production.s3-website-ap-northeast-1.amazonaws.com/)|[dev-pro](http://togodx-dev-production.s3-website-ap-northeast-1.amazonaws.com/)|
 |sparqlist-dev||[dev-dev](http://togodx-dev-dev.s3-website-ap-northeast-1.amazonaws.com/)|
-|dx-server-ep|[dx-server](https://togodx.dbcls.jp/human/)|dx-server-dev (TBA)|
+|dx-server-ep|[dx-server](https://togodx.dbcls.jp/human/)|[dx-server-dev](http://togodx-dx-server-dev.s3-website-ap-northeast-1.amazonaws.com)|
 |dx-server-aws|dx-server-aws (TBA)||
 
 ## ToDo
