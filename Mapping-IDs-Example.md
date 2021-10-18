@@ -1,3 +1,33 @@
+# Compound
+
+## ChEBI compound
+
+- 3128
+- 9927
+- 4785
+- 9589
+- 32301
+- 2668
+- 9637
+
+## ChEMBL compound
+
+- CHEMBL1472989
+- CHEMBL1069
+- CHEMBL578
+- CHEMBL1717
+- CHEMBL1200772
+- CHEMBL1491
+- CHEMBL1148
+
+心臓疾患の薬
+・メインテート　Bisoprolol Fumarate　β（ベータ）遮断薬
+・バルサルタン 【アンジオテンシンⅡ受容体拮抗薬】
+・レニベース　enalapril maleate　【ACE阻害薬】
+・パナルジン錠　Ticlopidine Hydrochloride　抗血小板薬
+・ワーファリン　Warfarin Potassium　経口抗凝固剤
+・アムロジピン錠　Amlodipine　カルシウム拮抗薬
+・ルプラック錠　利尿剤
 
 # Disease
 
