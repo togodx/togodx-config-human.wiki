@@ -52,7 +52,8 @@ memo: `nando->mondo` しかリンクはないが、routingで `nando->medgen` �
 - 0100768
 - 0002859
 
-
+- interaction, disease, compound にしか刺さらない、なぜ
+- mondo, meshに刺さらない、なぜ
 
 ### Set 2
 
@@ -62,3 +63,6 @@ debug用, disease4種共有しているはずのID
 - 0100768
 - 0005584
 - 0002861
+
+- interaction, disease, compound にしか刺さらない
+- meshには刺さるけどmondoには刺さらない、なぜ
