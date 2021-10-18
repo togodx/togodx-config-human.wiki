@@ -36,6 +36,11 @@ memo: `nando->mondo` しかリンクはないが、routingで `nando->medgen` �
 - D049288
 - D020391
 
+- 同じく glytoucan, togovar につながらない
+ - `mondo->medgen->glytoucan` が入ってるかどうか？
+ - `mondo->medgen->togovar` はつながるのにピンが刺さらない, togoidではつながること確認済み
+
+
 ## HP
 
 ドメイン3つ, cancer
