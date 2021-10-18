@@ -11,7 +11,7 @@
 - 2200859
 - 2200860
 
-memo: `nando->mondo` しかリンクはないので、routingがおかしいとピンが刺さらない (`nando->medgen`のrouteを通っているやつがいるがつながらん)
+memo: `nando->mondo` しかリンクはないが、routingで `nando->medgen` のrouteを通っているやつがいる、mapで刺さらない (chebi, chembl, pubchem compound)
 
 ## MONDO
 
@@ -22,6 +22,10 @@ memo: `nando->mondo` しかリンクはないので、routingがおかしいと�
 - 0016971
 - 0001347
 - 0009678
+
+- glytoucan, togovar につながらない
+ - `mondo->medgen->glytoucan` が入ってるかどうか？
+ - `mondo->medgen->togovar` はつながるのにピンが刺さらない, togoidではつながること確認済み
 
 ## MeSH
 
