@@ -1,6 +1,6 @@
-Welcome to the togodx-config-human wiki!
-
 ## 目次
+
+Welcome to the togodx-config-human wiki!
 
 * [[Deployment]] サーバ設置状況
 * [[Mapping IDs Example]] Map your IDs のサンプル例
