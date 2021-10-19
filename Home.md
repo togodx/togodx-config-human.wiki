@@ -13,7 +13,7 @@ Welcome to the togodx-config-human wiki!
 * [TODOリストシート](https://docs.google.com/spreadsheets/d/1Co_3yo9UBy3CMVVepYPKLv8sJJEqCbny/edit#gid=1834326510) (DBCLS Google sheets)
   * 技術的な落ち穂拾い
 
-### わりと急ぎ
+### わりと急ぎメモ
 
 * properties.json → attributes.jsonに移行する時にフラグ化したいもの
   * ソート順の mode
