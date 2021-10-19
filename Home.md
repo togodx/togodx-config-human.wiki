@@ -3,6 +3,10 @@ Welcome to the togodx-config-human wiki!
 * [[Deployment]] サーバ設置状況
 * [[Mapping IDs Example]] Map your IDs のサンプル例
 
+関連情報
+
+* [TogoDX-server設置手順Wiki](https://github.com/togodx/togodx-server/wiki)
+
 ## TODO
 
 * [今後すべきこと](https://docs.google.com/document/d/17BIkRUhNx_VZ7bvFLW1CF6zVJqKi7Wi0sM7XrCNasSU/edit) (DBCLS Google docs)
