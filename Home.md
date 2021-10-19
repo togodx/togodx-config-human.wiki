@@ -7,6 +7,7 @@ Welcome to the togodx-config-human wiki!
 
 関連情報
 
+* [TogoDX説明スライド](https://docs.google.com/presentation/d/1mlRAX8Hyt4C-X9s6-sACo2s8R2UU-LuQjMdt6qyj_u0/edit?usp=sharing)
 * [TogoDX-server設置手順Wiki](https://github.com/togodx/togodx-server/wiki)
 
 ## TODO
