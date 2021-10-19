@@ -5,12 +5,12 @@ Welcome to the togodx-config-human wiki!
 
 ## TODO
 
-* [今後すべきこと](https://docs.google.com/document/d/17BIkRUhNx_VZ7bvFLW1CF6zVJqKi7Wi0sM7XrCNasSU/edit)
+* [今後すべきこと](https://docs.google.com/document/d/17BIkRUhNx_VZ7bvFLW1CF6zVJqKi7Wi0sM7XrCNasSU/edit) (DBCLS Google docs)
   * 本当にあるべきバーをもう少し真面目に考えていく
     * バーを増やしていくためにも汎用的にするためにも RDF-config を整備し、そこからの SPARQList 生成フローを確立する
   * 俯瞰ビューに求められるものを再考する、データサイエンスのための結果取得を改善する
     * Gapminder的プロットやデータフレームの高度化
-* [TODOリストシート](https://docs.google.com/spreadsheets/d/1Co_3yo9UBy3CMVVepYPKLv8sJJEqCbny/edit#gid=1834326510) 
+* [TODOリストシート](https://docs.google.com/spreadsheets/d/1Co_3yo9UBy3CMVVepYPKLv8sJJEqCbny/edit#gid=1834326510) (DBCLS Google sheets)
   * 技術的な落ち穂拾い
 
 ### わりと急ぎ
