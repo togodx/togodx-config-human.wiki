@@ -1,1 +1,23 @@
 Welcome to the togodx-config-human wiki!
+
+* [[Deployment]] サーバ設置状況
+* [[Mapping IDs Example]] Map your IDs のサンプル例
+
+## TODO
+
+* [TODOリストシート](https://docs.google.com/spreadsheets/d/1Co_3yo9UBy3CMVVepYPKLv8sJJEqCbny/edit#gid=1834326510) 
+* [今後すべきこと](https://docs.google.com/document/d/17BIkRUhNx_VZ7bvFLW1CF6zVJqKi7Wi0sM7XrCNasSU/edit)
+
+### わりと急ぎ
+
+* properties.json → attributes.jsonに移行する時にフラグ化したいもの
+  * ソート順の mode
+  * DAGかどうか
+  * Map your IDsの対象とするかどうか
+  * Select target dataset の対象とするかどうか
+
+* View resultsのJSON改訂
+  * → Map attributesが遅い部分のロジック改修
+
+* ルーティングの変わったIDペアの relations への取り込み
+
