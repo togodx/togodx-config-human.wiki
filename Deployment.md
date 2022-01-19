@@ -14,6 +14,22 @@
 
 ## Deployment
 
+### 202201-
+
+|Backend/Frontend|Main|Dev|
+|:--:|:--:|:--:|
+|sparqlist-dev||[sparqlist-dev](http://togodx-dev-dev.s3-website-ap-northeast-1.amazonaws.com/)|
+|dx-server-ep||[dx-server-dev](http://togodx-dx-server-dev.s3-website-ap-northeast-1.amazonaws.com)|
+|dx-server-aws|[togodx.dbcls.jp/human](https://togodx.dbcls.jp/human/)||
+
+#### S3 bucket
+
+- `sparqlist-dev`: togodx-sparqlist-dev
+- `dx-server-dev`: togodx-dx-server-dev
+- `togodx.dbcls.jp/human`: togodx-production
+
+### 旧
+
 |Backend/Frontend|Main|Dev|
 |:--:|:--:|:--:|
 |sparqlist-production|[production](http://togodx-production.s3-website-ap-northeast-1.amazonaws.com/)|[dev-pro](http://togodx-dev-production.s3-website-ap-northeast-1.amazonaws.com/)|
