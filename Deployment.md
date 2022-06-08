@@ -26,7 +26,7 @@
 
 - `sparqlist-dev`: togodx-sparqlist-dev
 - `dx-server-dev`: togodx-dx-server-dev
-- `togodx.dbcls.jp/human`: togodx-production
+- `togodx.dbcls.jp/human`: togodx-dx-server
 
 ### 旧
 
