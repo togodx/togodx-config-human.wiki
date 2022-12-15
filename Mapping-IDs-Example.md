@@ -1,3 +1,8 @@
+# Gene 
+## Ensembl gene
+## Ensembl transcript
+## NCBI gene
+
 # Compound
 
 ## ChEBI compound
