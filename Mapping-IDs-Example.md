@@ -2,6 +2,11 @@
 ## Ensembl gene
 ## Ensembl transcript
 ## NCBI gene
+* COSMIC - The Cancer Gene Census (CGC) tier 2 158 genes 
+   * Source: https://cancer.sanger.ac.uk/cosmic/census?tier=2
+   * The Cancer Gene Census (CGC) is an ongoing effort to catalogue those genes which contain mutations that have been causally implicated in cancer and explain how dysfunction of these genes drives cancer. 
+   * Tier 2: A new section of the Census, which consists of genes with strong indications of a role in cancer but with less extensive available evidence. These are generally more recent targets, where the body of evidence supporting their role is still emerging.
+
 
 # Protein
 ## UniProt
