@@ -121,7 +121,7 @@ memo: nando,MONDOについては同じ疾患を選択。遺伝子を検索する
 - D018234(胞巣状軟部肉腫 関連遺伝子:ASPSCR1)
 - D018232(横紋筋肉腫 関連遺伝子：FOXO1,PAX7,PAX3)
 - D002813(軟骨肉腫 関連遺伝子:EXT1)
--Drug development phaseで、３を選択すると、それぞれの疾患IDに現在治療で利用されている薬剤がMapされる
+- Drug development phaseで、３を選択すると、それぞれの疾患IDに現在治療で利用されている薬剤がMapされる
 
 memo: MeSH,HPについては同じ疾患を選択。遺伝子を検索すると関連遺伝子が該当
 
@@ -170,6 +170,6 @@ nervous system 関連のHPO
 - 0012218(胞巣状軟部肉腫 関連遺伝子:ASPSCR1)
 - 0006779(横紋筋肉腫 関連遺伝子：FOXO1)
 - 0006765(軟骨肉腫 関連遺伝子:EXT1)
--Drug development phaseで、３を選択すると、それぞれの疾患IDに現在治療で利用されている薬剤がMapされる
+- Drug development phaseで、３を選択すると、それぞれの疾患IDに現在治療で利用されている薬剤がMapされる
 
 memo: MeSH,HPについては同じ疾患を選択。遺伝子を検索すると関連遺伝子が該当
