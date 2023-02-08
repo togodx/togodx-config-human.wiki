@@ -54,6 +54,20 @@
 - アムロジピン錠　Amlodipine　カルシウム拮抗薬
 - ルプラック錠　利尿剤
 
+# GlyTouCan
+List of colon carcinoma involving glycan related genes. ([ref](https://glycosmos.org/diseases/index?disease_id_display=true&q%5Bdisease_id_cont_any%5D=colon%20carcinoma&disease_name_display=true&q%5Bdisease_name_cont_any%5D=colon%20carcinoma&gene_symbol_display=true&q%5Bgene_symbol_cont_any%5D=colon%20carcinoma&gene_id_display=true&q%5Bgene_id_cont_any%5D=colon%20carcinoma&q%5Bm%5D=or)
+
+G00049MO
+G00056MO
+G99053DY
+G01534TU
+G19749DC
+G11647UD
+G17126MK
+G17173XA
+G64904FE
+G58670TY
+
 # Disease
 
 ## NANDO
