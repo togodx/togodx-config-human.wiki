@@ -19,7 +19,7 @@
 |Env|app URL|config-human branch|backend|
 |:--|:--|:--|:--|
 |Production|https://togodx.dbcls.jp/human/|main|ep.dbcls.jp|
-|Development|https://togodx-dx-server-dev.s3-website-ap-northeast-1.amazonaws.com/|dev|ep.dbcls.jp|
+|Development|http://togodx-dx-server-dev.s3-website-ap-northeast-1.amazonaws.com/|dev|ep.dbcls.jp|
 
 ### 202201-
 
