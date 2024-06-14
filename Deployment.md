@@ -1,3 +1,18 @@
+## Actions
+
+togodx/togodx-config-human の repo で設定してある actions は以下。
+
+- [build-document](https://github.com/togodx/togodx-config-human/blob/develop/.github/workflows/build-document.yaml)
+  - togodx の `docs` をビルドする。手動実行のみ。
+- [deploy.dx-server.dev](https://github.com/togodx/togodx-config-human/blob/develop/.github/workflows/deploy.dx-server.dev.yaml)
+  - dev 環境のデプロイする。`develop` ブランチに push されると走る。togodx/togodx-app の変更のみ反映させるため、手動でも実行できる。
+- [deploy.production](https://github.com/togodx/togodx-config-human/blob/develop/.github/workflows/deploy.production.yaml)
+  - production 環境のデプロイする。`main` ブランチに push されると走る。togodx/togodx-app の変更のみ反映させるため、手動でも実行できる。
+- [release](https://github.com/togodx/togodx-config-human/blob/develop/.github/workflows/release.yaml)
+  - ソースコードを zip に固めて github 上で release する。 `main` ブランチに push されると走る。
+
+togodx/togodx-app では 手動もしくは `develop` ブランチへの push で走る dev 環境へのデプロイ action がある ([deploy.dx-server.dev](https://github.com/togodx/togodx-app/blob/develop/.github/workflows/deploy.dx-server.dev.yaml)) が、これは app 変更後の動作確認用。
+
 ## Frontend
 
 - Main: main branch of [togodx/togodx-app](https://github.com/togodx/togodx-app/tree/main)
